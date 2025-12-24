@@ -1,0 +1,55 @@
+2) style.css
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+
+body{
+  overflow:hidden;
+  background: radial-gradient(1200px 800px at 45% 30%,
+    #0d1b4a 0%, #07102e 35%, #030818 100%);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Canvas full màn hình */
+#c{
+  width: 100vw;
+  height: 100vh;
+  display:block;
+}
+
+/* HUD giống ảnh: pill nền mờ, góc phải trên */
+.hud{
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(10, 18, 45, 0.55);
+  border: 1px solid rgba(255,255,255,0.10);
+  backdrop-filter: blur(10px);
+  color: rgba(255,255,255,0.85);
+}
+
+.icon-btn{
+  width: 40px; height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: white;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+#vol{
+  width: 180px;
+}
+
+#label{
+  font-size: 14px;
+  opacity: 0.9;
+  white-space: nowrap;
+}
